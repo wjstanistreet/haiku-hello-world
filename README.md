@@ -1,3 +1,9 @@
+# Testing Claude CLI
+This is a little entry project, testing Claude Haiku 4.5, after getting to try the Claude CLI in a hackathon.
+
+I gave Claude a blank Scala project called `hello-world` and asked it to create an "impressive hello world," seeing how 
+it would interpret the word 'impressive'. This is what it came up with:
+
 # Hello World - Scala 3 Edition 🚀
 
 A sophisticated "Hello World" application built with **Scala 3**, demonstrating best practices and modern language features.
